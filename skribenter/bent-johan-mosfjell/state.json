@@ -993,6 +993,33 @@
       "firstSeenAt": "2026-11-23T15:24:34.966Z"
     },
     {
+      "title": "Hvordan ser du på innvandrere?",
+      "url": "https://www.liberaleren.no/2026/11/25/hvordan-ser-du-pa-innvandrere/",
+      "date": "2026-11-25",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-11-30T16:14:20.691Z"
+    },
+    {
+      "title": "La folk leie ut boligen sin",
+      "url": "https://www.liberaleren.no/2026/11/27/la-folk-leie-ut-boligen-sin/",
+      "date": "2026-11-27",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-11-30T16:14:20.691Z"
+    },
+    {
+      "title": "Kunnskapsløst om datasentre",
+      "url": "https://www.liberaleren.no/2026/11/29/kunnskapslost-om-datasentre/",
+      "date": "2026-11-29",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-11-30T16:14:20.691Z"
+    },
+    {
       "title": "Liberalismen er viktigere enn noensinne",
       "publication": "Minerva",
       "kind": "kronikk",
@@ -1056,13 +1083,13 @@
   "knownEvents": [],
   "lastDecision": {
     "writerId": "bent-johan-mosfjell",
-    "action": "full",
+    "action": "update-list",
     "reasons": [
-      "6 nye tekster (grense 5)"
+      "3 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": "bent-johan-mosfjell.jpg",
-  "lastCheckedAt": "2026-11-23T15:24:34.966Z",
+  "lastCheckedAt": "2026-11-30T16:14:20.691Z",
   "lastResearchedAt": "2026-11-23T15:24:34.966Z",
   "lastWrittenAt": "2026-11-23T15:24:34.966Z"
 }

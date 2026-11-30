@@ -278,6 +278,15 @@
       "firstSeenAt": "2026-10-26T10:32:42.441Z"
     },
     {
+      "title": "Når retten blir utilgjengelig: Domstolstilgang i forvaltningssaker og behovet for reform",
+      "date": "2026-11",
+      "publication": "Civita",
+      "kind": "rapport",
+      "url": "https://civita.no/notat/domstolstilgang-i-forvaltningssaker-barrierer-konsekvenser-og-reformbehov-br-strong-strong/",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-11-30T16:14:20.691Z"
+    },
+    {
       "title": "Det er ikke statsstøtte gründerne trenger",
       "date": "2026-11-01",
       "publication": "Dagens Næringsliv",
@@ -417,7 +426,7 @@
     ]
   },
   "imagePath": "lars-peder-nordbakken.jpg",
-  "lastCheckedAt": "2026-11-23T15:24:34.966Z",
+  "lastCheckedAt": "2026-11-30T16:14:20.691Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }
