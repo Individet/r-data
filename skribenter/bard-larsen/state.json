@@ -49,6 +49,24 @@
       "firstSeenAt": "2026-10-19T10:18:53.551Z"
     },
     {
+      "title": "Eldreomsorgen: Mot krise, eller har vi kontroll?",
+      "date": "2026-12",
+      "publication": "Civita",
+      "kind": "rapport",
+      "url": "https://civita.no/",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-07T16:21:16.602Z"
+    },
+    {
+      "title": "Trangt i norsk offentlighet",
+      "date": "2026-12-04",
+      "publication": "Aftenposten",
+      "kind": "kronikk",
+      "url": "https://civita.no/menneskerettigheter-og-demokrati/trangt-i-norsk-offentlighet/",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-07T16:21:16.602Z"
+    },
+    {
       "title": "Totalitarisme på avveier",
       "date": "7. februar 2013",
       "publication": "Minerva / Civita",
@@ -140,11 +158,11 @@
     "writerId": "bard-larsen",
     "action": "update-list",
     "reasons": [
-      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "2 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-11-30T16:14:20.691Z",
+  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

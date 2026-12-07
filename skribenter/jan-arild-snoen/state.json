@@ -411,6 +411,33 @@
       "firstSeenAt": "2026-11-30T16:14:20.691Z"
     },
     {
+      "title": "Nytt fransk høyre-alternativ",
+      "date": "2026-12-03",
+      "publication": "SNOEN (Substack)",
+      "kind": "bloggpost",
+      "url": "https://snoen.substack.com/p/nytt-fransk-høyre-alternativ",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-07T16:21:16.602Z"
+    },
+    {
+      "title": "Underveisrapport til mine abonnenter",
+      "date": "2026-12-04",
+      "publication": "SNOEN (Substack)",
+      "kind": "bloggpost",
+      "url": "https://snoen.substack.com/p/underveisrapport-til-mine-abonnenter-79b",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-07T16:21:16.602Z"
+    },
+    {
+      "title": "Gi meg et Listhaug-marked!",
+      "date": "2026-12-05",
+      "publication": "SNOEN (Substack)",
+      "kind": "bloggpost",
+      "url": "https://snoen.substack.com/p/gi-meg-et-listhaug-marked",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-07T16:21:16.602Z"
+    },
+    {
       "title": "De sender også de beste",
       "publication": "SNOEN",
       "kind": "bloggpost",
@@ -539,13 +566,13 @@
   ],
   "lastDecision": {
     "writerId": "jan-arild-snoen",
-    "action": "full",
+    "action": "update-list",
     "reasons": [
-      "6 nye tekster (grense 5)"
+      "3 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": "jan-arild-snoen.jpg",
-  "lastCheckedAt": "2026-11-30T16:14:20.691Z",
+  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
   "lastResearchedAt": "2026-11-30T16:14:20.691Z",
   "lastWrittenAt": "2026-11-30T16:14:20.691Z"
 }

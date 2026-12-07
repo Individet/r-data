@@ -496,18 +496,27 @@
       "kind": "artikkel",
       "foundBy": "feed",
       "firstSeenAt": "2026-10-12T12:28:06.477Z"
+    },
+    {
+      "title": "Jeg er den tøffeste, jeg er den sterkeste, jeg er James Bond",
+      "url": "https://www.liberaleren.no/2026/12/07/jeg-er-den-toffeste-jeg-er-den-sterkeste-jeg-er-james-bond/",
+      "date": "2026-12-07",
+      "publication": "Arne Eidshagen – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-07T16:21:16.602Z"
     }
   ],
   "knownEvents": [],
   "lastDecision": {
     "writerId": "arne-eidshagen",
-    "action": "skip",
+    "action": "update-list",
     "reasons": [
-      "ingenting nytt siden forrige kjøring"
+      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-11-30T16:14:20.691Z",
+  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }
