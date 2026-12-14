@@ -29,6 +29,15 @@
       "firstSeenAt": "2026-11-09T13:24:16.332Z"
     },
     {
+      "title": "En sosialist i Det hvite hus?",
+      "date": "2026-12-11",
+      "publication": "Dagbladet",
+      "kind": "kronikk",
+      "url": "https://www.dagbladet.no/meninger/en-sosialist-i-det-hvite-hus/85538039",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-14T21:41:33.452Z"
+    },
+    {
       "title": "300: Dydsetikk i Hollywood-form",
       "publication": "Civita",
       "kind": "artikkel",
@@ -310,13 +319,13 @@
   ],
   "lastDecision": {
     "writerId": "eirik-lokke",
-    "action": "skip",
+    "action": "update-list",
     "reasons": [
-      "ingenting nytt siden forrige kjøring"
+      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
+  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

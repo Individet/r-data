@@ -282,6 +282,15 @@
       "firstSeenAt": "2026-12-07T16:21:16.602Z"
     },
     {
+      "title": "Podcast: Norge er dyrt",
+      "url": "https://www.gullstandard.no/2026/12/12/podcast-norge-er-dyrt/",
+      "date": "2026-12-12",
+      "publication": "Vegard Martinsen – Gullstandard",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-14T21:41:33.452Z"
+    },
+    {
       "title": "Elon Musks svik",
       "publication": "Gullstandard",
       "kind": "artikkel",
@@ -320,7 +329,7 @@
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
+  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

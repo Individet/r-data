@@ -132,6 +132,13 @@
       "firstSeenAt": "2026-10-19T10:18:53.551Z"
     },
     {
+      "title": "Kunstig intelligens, fremmedgjøring og ideologi",
+      "publication": "Agora",
+      "kind": "akademisk",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-14T21:41:33.452Z"
+    },
+    {
       "title": "Resisting right-wing populism in power: a comparative analysis of the Facebook activities of social movements in Italy and the UK",
       "kind": "akademisk",
       "foundBy": "research",
@@ -149,13 +156,13 @@
   "knownEvents": [],
   "lastDecision": {
     "writerId": "helge-hiram-jensen",
-    "action": "skip",
+    "action": "update-list",
     "reasons": [
-      "ingenting nytt siden forrige kjøring"
+      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
+  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

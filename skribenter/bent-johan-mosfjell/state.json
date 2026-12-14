@@ -1029,6 +1029,33 @@
       "firstSeenAt": "2026-12-07T16:21:16.602Z"
     },
     {
+      "title": "Pengespill er glede og kos",
+      "url": "https://www.liberaleren.no/2026/12/10/pengespill-er-glede-og-kos/",
+      "date": "2026-12-10",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-14T21:41:33.452Z"
+    },
+    {
+      "title": "Dumskapen som aldri forsvinner",
+      "url": "https://www.liberaleren.no/2026/12/13/dumskapen-som-aldri-forsvinner/",
+      "date": "2026-12-13",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-14T21:41:33.452Z"
+    },
+    {
+      "title": "Kontanter er viktig for personlig frihet",
+      "url": "https://www.liberaleren.no/2026/12/14/kontanter-er-viktig-for-personlig-frihet/",
+      "date": "2026-12-14",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-14T21:41:33.452Z"
+    },
+    {
       "title": "Liberalismen er viktigere enn noensinne",
       "publication": "Minerva",
       "kind": "kronikk",
@@ -1094,11 +1121,11 @@
     "writerId": "bent-johan-mosfjell",
     "action": "update-list",
     "reasons": [
-      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "3 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": "bent-johan-mosfjell.jpg",
-  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
+  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
   "lastResearchedAt": "2026-11-23T15:24:34.966Z",
   "lastWrittenAt": "2026-11-23T15:24:34.966Z"
 }

@@ -156,13 +156,13 @@
   "knownEvents": [],
   "lastDecision": {
     "writerId": "bard-larsen",
-    "action": "update-list",
+    "action": "skip",
     "reasons": [
-      "2 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "ingenting nytt siden forrige kjøring"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-07T16:21:16.602Z",
+  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }
