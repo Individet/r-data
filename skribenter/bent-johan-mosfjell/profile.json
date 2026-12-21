@@ -122,6 +122,11 @@
       "label": "Videointervju for Liberalistene om skole og utdanning"
     },
     {
+      "type": "intervju",
+      "url": "https://open.spotify.com/episode/0eMsmaWcjLGprYaUNPZKZn",
+      "label": "Liberaleren Podcast #291 – om Trump"
+    },
+    {
       "type": "annet",
       "url": "https://www.minerva.no/bent-johan-mosfjell-borgerlig-boker/hoyresidens-kanon-er-ingen-gavepakke-til-venstresiden/438324",
       "label": "Debatt i Minerva om Mosfjells kritikk av høyresidens litterære kanon"
@@ -151,18 +156,18 @@
     "Har arbeidet som lærer siden 2008, ved Stasjonsfjellet skole frem til 2015 og deretter ved privatskolen Humanistskolen i Oslo, hvor han underviser i samfunnsfag, naturfag og matematikk.",
     "Driver undervisningsressursen tilpasset.no med undervisningsvideoer i skolefag.",
     "Stilte til kommunevalget i Oslo i 2019 som kandidat for det libertarianske partiet Liberalistene.",
+    "Ifølge norsk Wikipedia registrert med partitilhørighet til Det Liberale Folkepartiet.",
     "Innvilget livsvarig medlemskap i Det Norske Studentersamfund, der han blant annet var ildsjel i Kulturutvalget og tok initiativ til Onsdagsdebatten, og er ifølge Liberalerens egen redaktørbiografi utnevnt til \"ridder av Griseordenen\".",
     "Har skrevet i de liberalistiske tidsskriftene Fri politisk journal, Ideer om frihet, Nyliberaleren og Ama-Gi.",
-    "Ifølge Wikidata registrert tilknyttet partiet Det Liberale Folkepartiet (DLF).",
     "Registrert innehaver av enkeltpersonforetaket «Mosfjells Institutt for Politisk Teori», og har ifølge Brønnøysundregistrene vært styreleder i Fridemokratene, Liberaleren og Libertariansk Forum, samt styremedlem i Humanistskolens Venner.",
-    "Skriver jevnlig essays og kronikker for Minerva i tillegg til sitt daglige virke som sjefredaktør i Liberaleren, der han fortsatt publiserer nye kommentarartikler nær daglig."
+    "Skriver jevnlig essays og kronikker for Minerva og har også publisert i Utrop, i tillegg til sitt daglige virke som sjefredaktør i Liberaleren, der han fortsatt publiserer nye kommentarartikler nær daglig."
   ],
   "freedomContributions": [
     "Grunnla i 1999 og har i over to tiår redigert og skrevet for Liberaleren, en av Norges mest sentrale liberalistiske/libertarianske nettpublikasjoner, som blant annet forsvarer eiendomsrett, ytringsfrihet og fri bevegelse.",
     "Etablerte Libertariansk Forum og tidsskriftet Nytt Paradigme for å bygge et selvstendig libertariansk tankegods i Norge, uavhengig av etablerte partier.",
     "Grunnla svartarbeid.no, et nettsted som ideologisk argumenterer mot beskatning ut fra prinsippet om selveierskap – at mennesker eier seg selv og produktet av eget arbeid, og at skatt dermed er en form for tvang.",
     "Skrev i Minerva om Robert Nozick og bidro til å gjøre libertariansk eiendoms- og rettighetsteori tilgjengelig for et norsk publikum, og har i essayet «Liberalismen er viktigere enn noensinne» argumentert for liberalismens fortsatte relevans i møte med autoritære strømninger.",
-    "Har offentlig tatt til orde for åpne grenser og fri innvandring, blant annet med det kjente utsagnet om å erstatte grensekontroller med velkomstskilt, fremført fra talerstolen i Det Norske Studentersamfund i 2001.",
+    "Har offentlig tatt til orde for åpne grenser og fri innvandring, blant annet med det kjente utsagnet om å erstatte grensekontroller med velkomstskilt, fremført fra talerstolen i Det Norske Studentersamfund i 2001, og har i Utrop argumentert for at en innvandringsvennlig politikk er en vinnersak som liberalister bør omfavne.",
     "Har i Minerva argumentert mot utvidet verneplikt, og beskrevet den som en krenkelse av individets rett til å bestemme over eget liv.",
     "Stilte som kandidat for Liberalistene ved kommunevalget 2019 i Oslo, og tok i den forbindelse til orde for lavere offentlige utgifter og et sterkere libertariansk alternativ i norsk politikk.",
     "Har gjennom artikler på Liberaleren tatt til orde for avvikling av statlig støtte til tros- og livssynssamfunn som en forutsetning for reell trosfrihet.",
@@ -179,7 +184,8 @@
     "Har i artikkelen «Er det bedre at demokratier tar feil?» brukt Hayeks The Road to Serfdom og The Constitution of Liberty til å argumentere for at ubegrenset demokratisk flertallsstyre er en trussel mot individets frihet, fordi feilgrep i et demokrati rammer hele samfunnet på en gang.",
     "Har argumentert mot statlig kontroll og overvåking av borgerne i trafikken i artikkelen «Storebror ser deg på veiene!».",
     "Har kritisert statlige strømstøtteordninger som Norgepris som økonomisk uforstandige inngrep som vrir folks insentiver, i artikkelen «Når populisme trumfer klima og økonomi».",
-    "Har forsvart Pride som uttrykk for individers rett til å leve og elske som de selv ønsker, i artikkelen «Pride er viktigere enn noensinne!»."
+    "Har forsvart Pride som uttrykk for individers rett til å leve og elske som de selv ønsker, i artikkelen «Pride er viktigere enn noensinne!».",
+    "Har i Minerva-essayet «Frykten for de beste løsningene» argumentert for at privat konkurranse er bedre enn offentlig monopol, også innenfor justissektoren – et tidlig eksempel på hans argumentasjon for markedsløsninger på tradisjonelt statlige oppgaver."
   ],
   "themes": [
     "Libertarianisme og liberalisme",
@@ -193,19 +199,27 @@
   ],
   "texts": [
     {
-      "title": "Det libertarianske paradigmet",
-      "date": "2006-01-01",
+      "title": "Ukvalifiserte lærere?",
+      "date": "2026-10-01",
       "publication": "Liberaleren",
-      "kind": "artikkel",
-      "url": "https://www.liberaleren.no/2006/01/01/det-libertarianske-paradigmet/",
+      "kind": "kronikk",
+      "url": "https://www.liberaleren.no/2026/10/01/ukvalifiserte-laerere/",
       "foundBy": "research"
     },
     {
-      "title": "Kampen om ideene",
-      "date": "2008-12-16",
+      "title": "Konspigjengen",
+      "date": "2026-02-26",
       "publication": "Liberaleren",
       "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2008/12/16/kampen-om-ideene/",
+      "url": "https://www.liberaleren.no/2026/02/26/konspigjengen/",
+      "foundBy": "research"
+    },
+    {
+      "title": "Folk flest er positive til innvandring",
+      "date": "2020-01-11",
+      "publication": "Utrop",
+      "kind": "kronikk",
+      "url": "https://www.utrop.no/plenum/ytringer/203081/",
       "foundBy": "research"
     },
     {
@@ -215,191 +229,8 @@
       "kind": "kronikk",
       "url": "https://www.minerva.no/frykten-for-de-beste-losningene/117808",
       "foundBy": "research"
-    },
-    {
-      "title": "Velkommen til nye Liberaleren",
-      "date": "2019-11-01",
-      "publication": "Liberaleren",
-      "kind": "annet",
-      "url": "https://www.liberaleren.no/2019/11/01/velkommen-til-nye-liberaleren/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Fremdeles liberal?",
-      "date": "2024-05-15",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2024/05/15/fremdeles-liberal/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Høyresidens kanon er ingen gavepakke til venstresiden",
-      "publication": "Minerva",
-      "kind": "kronikk",
-      "url": "https://www.minerva.no/bent-johan-mosfjell-borgerlig-boker/hoyresidens-kanon-er-ingen-gavepakke-til-venstresiden/438324",
-      "foundBy": "research"
-    },
-    {
-      "title": "Hva sier AI om mine politiske meninger?",
-      "date": "2025-08-10",
-      "publication": "Liberaleren",
-      "kind": "bloggpost",
-      "url": "https://www.liberaleren.no/2025/08/10/hva-sier-ai-om-mine-politiske-meninger/",
-      "foundBy": "research"
-    },
-    {
-      "title": "17. mai, Toje og ytringsfriheten",
-      "date": "2026-04-05",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/04/05/17-mai-toje-og-ytringsfriheten/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Når populisme trumfer klima og økonomi",
-      "date": "2026-05-20",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/05/20/nar-populisme-trumfer-klima-og-okonomi/",
-      "foundBy": "research"
-    },
-    {
-      "title": "La Suel bli i Norge",
-      "date": "2026-05-29",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/05/29/la-suel-bli-i-norge/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Pride er viktigere enn noensinne!",
-      "date": "2026-06-01",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/06/01/pride-er-viktigere-enn-noensinne/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Tyven, tyven skal du hete",
-      "date": "2026-07-11",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/07/11/tyven-tyven-skal-du-hete/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Mennesker er ikke farlige",
-      "date": "2026-07-16",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/07/16/mennesker-er-ikke-farlige/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Journalistiske gribber",
-      "date": "2026-07-21",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/07/21/journalistiske-gribber/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Det vanskelige skillet",
-      "date": "2026-08-06",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/08/06/det-vanskelige-skillet/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Vi trenger mer seksualisering",
-      "date": "2026-08-16",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/08/16/vi-trenger-mer-seksualisering/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Ideer om frihet nr 3",
-      "date": "2026-08-23",
-      "publication": "Liberaleren",
-      "kind": "annet",
-      "url": "https://www.liberaleren.no/2026/08/23/ideer-om-frihet-nr-3/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Barn trenger ubehag og utfordringer",
-      "date": "2026-08-28",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/08/28/barn-trenger-ubehag-og-utfordringer/",
-      "foundBy": "research"
-    },
-    {
-      "title": "Raus og romslig",
-      "date": "2026-08-29",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Alle taper på en tollkrig",
-      "date": "2026-08",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Hun burde blitt dronning",
-      "date": "2026-09-01",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Avskaff monarkiet! Privatiser kongehuset!",
-      "date": "2026-09-02",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Alkohol, sex og makt",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Nicolai Østeby vant lederkampen i Unge Høyre",
-      "publication": "Liberaleren",
-      "kind": "artikkel",
-      "foundBy": "research"
-    },
-    {
-      "title": "Hjelp Dorota!",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Ja til høy pris på diesel",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Fint og viktig fra AUF, men",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
-    },
-    {
-      "title": "Dumme, dumme, dumme, dum?",
-      "publication": "Liberaleren",
-      "kind": "kronikk",
-      "foundBy": "research"
     }
   ],
   "sources": [],
-  "researchedAt": "2026-11-23T15:38:40.983Z"
+  "researchedAt": "2026-12-21T12:32:12.574Z"
 }

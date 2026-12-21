@@ -38,6 +38,15 @@
       "firstSeenAt": "2026-12-14T21:41:33.452Z"
     },
     {
+      "title": "Trump er (også) en trussel mot USA",
+      "date": "2026-12-15",
+      "publication": "Finansavisen",
+      "kind": "kronikk",
+      "url": "https://www.finansavisen.no/politikk/2026/12/15/8403014/trump-er-ogsa-en-trussel-mot-usa",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
       "title": "300: Dydsetikk i Hollywood-form",
       "publication": "Civita",
       "kind": "artikkel",
@@ -325,7 +334,7 @@
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
+  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

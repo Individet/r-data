@@ -1056,6 +1056,51 @@
       "firstSeenAt": "2026-12-14T21:41:33.452Z"
     },
     {
+      "title": "Ulykker er opium til formyndermenneskene",
+      "url": "https://www.liberaleren.no/2026/12/15/ulykker-er-opium-til-formyndermenneskene/",
+      "date": "2026-12-15",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
+      "title": "Dette var Israels største trussel",
+      "url": "https://www.liberaleren.no/2026/12/16/dette-var-israels-storste-trussel/",
+      "date": "2026-12-16",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
+      "title": "Vi bør ikke ta hensyn til fordommer mot innvandrere",
+      "url": "https://www.liberaleren.no/2026/12/17/vi-bor-ikke-ta-hensyn-til-fordommer-mot-innvandrere/",
+      "date": "2026-12-17",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
+      "title": "Ukens beste nyhet",
+      "url": "https://www.liberaleren.no/2026/12/18/ukens-beste-nyhet/",
+      "date": "2026-12-18",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
+      "title": "Politiet gjør ikke jobben sin",
+      "url": "https://www.liberaleren.no/2026/12/19/politiet-gjor-ikke-jobben-sin/",
+      "date": "2026-12-19",
+      "publication": "Bent Johan Mosfjell – Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
       "title": "Liberalismen er viktigere enn noensinne",
       "publication": "Minerva",
       "kind": "kronikk",
@@ -1119,13 +1164,13 @@
   "knownEvents": [],
   "lastDecision": {
     "writerId": "bent-johan-mosfjell",
-    "action": "update-list",
+    "action": "full",
     "reasons": [
-      "3 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "5 nye tekster (grense 5)"
     ]
   },
   "imagePath": "bent-johan-mosfjell.jpg",
-  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
-  "lastResearchedAt": "2026-11-23T15:24:34.966Z",
-  "lastWrittenAt": "2026-11-23T15:24:34.966Z"
+  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
+  "lastResearchedAt": "2026-12-21T12:22:04.454Z",
+  "lastWrittenAt": "2026-12-21T12:22:04.454Z"
 }

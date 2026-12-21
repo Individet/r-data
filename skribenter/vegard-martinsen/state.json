@@ -291,6 +291,15 @@
       "firstSeenAt": "2026-12-14T21:41:33.452Z"
     },
     {
+      "title": "Podcast: Nobels fredspris",
+      "url": "https://www.gullstandard.no/2026/12/19/podcast-nobels-fredspris/",
+      "date": "2026-12-19",
+      "publication": "Vegard Martinsen – Gullstandard",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
       "title": "Elon Musks svik",
       "publication": "Gullstandard",
       "kind": "artikkel",
@@ -329,7 +338,7 @@
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
+  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

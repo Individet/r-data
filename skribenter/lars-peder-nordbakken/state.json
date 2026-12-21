@@ -305,6 +305,15 @@
       "firstSeenAt": "2026-11-23T15:24:34.966Z"
     },
     {
+      "title": "Formuesulikhet – hva måles egentlig?",
+      "date": "2026-12-07",
+      "publication": "Civita",
+      "kind": "rapport",
+      "url": "https://civita.no/notat/formuesulikhet-hva-m-les-egentlig/",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-21T12:22:04.454Z"
+    },
+    {
       "title": "Aktiv næringspolitikk for jobbenes del, ikke klimaets?",
       "publication": "Civita",
       "kind": "artikkel",
@@ -420,13 +429,13 @@
   "knownEvents": [],
   "lastDecision": {
     "writerId": "lars-peder-nordbakken",
-    "action": "skip",
+    "action": "update-list",
     "reasons": [
-      "ingenting nytt siden forrige kjøring"
+      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": "lars-peder-nordbakken.jpg",
-  "lastCheckedAt": "2026-12-14T21:41:33.452Z",
+  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }
