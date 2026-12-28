@@ -76,6 +76,24 @@
       "firstSeenAt": "2026-12-07T16:21:16.602Z"
     },
     {
+      "title": "Lys og mørke i skulptur: Kulturprat med Mathilde Fasting",
+      "date": "2026-12-21",
+      "publication": "Minerva",
+      "kind": "podkast",
+      "url": "https://www.minerva.no/ervin-loffler-lyse-i-marmor-skyggen-i-bronse-mathilde-fasting/lys-og-morke-i-skulptur-kulturprat-med-mathilde-fasting/526664",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-28T13:42:58.288Z"
+    },
+    {
+      "title": "Skatteflukten er et problem",
+      "date": "2026-12-24",
+      "publication": "Klassekampen",
+      "kind": "kronikk",
+      "url": "https://klassekampen.no/artikkel/2026-12-24/debatt-skatteflukten-er-et-problem",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-28T13:42:58.288Z"
+    },
+    {
       "title": "Borgerlønn på norsk",
       "date": "",
       "publication": "Aftenposten",
@@ -220,13 +238,13 @@
   ],
   "lastDecision": {
     "writerId": "mathilde-fasting",
-    "action": "skip",
+    "action": "update-list",
     "reasons": [
-      "ingenting nytt siden forrige kjøring"
+      "2 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
+  "lastCheckedAt": "2026-12-28T13:42:58.288Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

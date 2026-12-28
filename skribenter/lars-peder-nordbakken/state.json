@@ -429,13 +429,13 @@
   "knownEvents": [],
   "lastDecision": {
     "writerId": "lars-peder-nordbakken",
-    "action": "update-list",
+    "action": "skip",
     "reasons": [
-      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "ingenting nytt siden forrige kjøring"
     ]
   },
   "imagePath": "lars-peder-nordbakken.jpg",
-  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
+  "lastCheckedAt": "2026-12-28T13:42:58.288Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

@@ -47,6 +47,24 @@
       "firstSeenAt": "2026-12-21T12:22:04.454Z"
     },
     {
+      "title": "Ser vi slutten på Trumps tidsalder?",
+      "date": "2026-12-26",
+      "publication": "ABC Nyheter",
+      "kind": "kronikk",
+      "url": "https://www.abcnyheter.no/stemmer/ser-vi-slutten-pa-trumps-tidsalder/1764972",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-28T13:42:58.288Z"
+    },
+    {
+      "title": "USA-ekspert Eirik Løkke om angrep på Cuba: – Ekstra farlig",
+      "date": "2026-12-28",
+      "publication": "Finansavisen",
+      "kind": "artikkel",
+      "url": "https://www.finansavisen.no/samfunn/2026/12/28/8406581/usa-ekspert-eirik-lokke-om-angrep-pa-cuba-ekstra-farlig",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-28T13:42:58.288Z"
+    },
+    {
       "title": "300: Dydsetikk i Hollywood-form",
       "publication": "Civita",
       "kind": "artikkel",
@@ -330,11 +348,11 @@
     "writerId": "eirik-lokke",
     "action": "update-list",
     "reasons": [
-      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "2 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
+  "lastCheckedAt": "2026-12-28T13:42:58.288Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }

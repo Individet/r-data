@@ -579,6 +579,13 @@
       "firstSeenAt": "2026-10-19T10:18:53.551Z"
     },
     {
+      "title": "USA-ekspert Jan Arild Snoen om angrep på Cuba: – Trump vil vise styrke",
+      "publication": "Finansavisen",
+      "kind": "artikkel",
+      "foundBy": "change-check",
+      "firstSeenAt": "2026-12-28T13:42:58.288Z"
+    },
+    {
       "title": "Vi trenger ikke gi ekstremister 12 minutter av NRKs beste sendetid",
       "publication": "Aftenposten",
       "kind": "kronikk",
@@ -613,11 +620,11 @@
     "writerId": "jan-arild-snoen",
     "action": "update-list",
     "reasons": [
-      "3 nye tekster — oppdaterer tekstlista uten ny profiltekst"
+      "1 nye tekster — oppdaterer tekstlista uten ny profiltekst"
     ]
   },
   "imagePath": "jan-arild-snoen.jpg",
-  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
+  "lastCheckedAt": "2026-12-28T13:42:58.288Z",
   "lastResearchedAt": "2026-11-30T16:14:20.691Z",
   "lastWrittenAt": "2026-11-30T16:14:20.691Z"
 }

@@ -13,7 +13,7 @@
     {
       "type": "blogg",
       "url": "https://bentmosfjell.no/",
-      "label": "Bent Mosfjell sin personlige blogg"
+      "label": "Bent Mosfjell sin personlige blogg (oppgitt som offisiell nettside på Wikidata)"
     },
     {
       "type": "x",
@@ -160,7 +160,8 @@
     "Innvilget livsvarig medlemskap i Det Norske Studentersamfund, der han blant annet var ildsjel i Kulturutvalget og tok initiativ til Onsdagsdebatten, og er ifølge Liberalerens egen redaktørbiografi utnevnt til \"ridder av Griseordenen\".",
     "Har skrevet i de liberalistiske tidsskriftene Fri politisk journal, Ideer om frihet, Nyliberaleren og Ama-Gi.",
     "Registrert innehaver av enkeltpersonforetaket «Mosfjells Institutt for Politisk Teori», og har ifølge Brønnøysundregistrene vært styreleder i Fridemokratene, Liberaleren og Libertariansk Forum, samt styremedlem i Humanistskolens Venner.",
-    "Skriver jevnlig essays og kronikker for Minerva og har også publisert i Utrop, i tillegg til sitt daglige virke som sjefredaktør i Liberaleren, der han fortsatt publiserer nye kommentarartikler nær daglig."
+    "Skriver jevnlig essays og kronikker for Minerva og har også publisert i Utrop, i tillegg til sitt daglige virke som sjefredaktør i Liberaleren, der han fortsatt publiserer nye kommentarartikler nær daglig, inkludert gjennom hele 2025 og 2026.",
+    "Dekker jevnlig Unge Venstres landsmøter for Liberaleren, med reportasjer og portretter av unge liberale politikere."
   ],
   "freedomContributions": [
     "Grunnla i 1999 og har i over to tiår redigert og skrevet for Liberaleren, en av Norges mest sentrale liberalistiske/libertarianske nettpublikasjoner, som blant annet forsvarer eiendomsrett, ytringsfrihet og fri bevegelse.",
@@ -172,7 +173,7 @@
     "Stilte som kandidat for Liberalistene ved kommunevalget 2019 i Oslo, og tok i den forbindelse til orde for lavere offentlige utgifter og et sterkere libertariansk alternativ i norsk politikk.",
     "Har gjennom artikler på Liberaleren tatt til orde for avvikling av statlig støtte til tros- og livssynssamfunn som en forutsetning for reell trosfrihet.",
     "Har skrevet kritisk om narkotikaforbudet og løftet frem enkeltpersoner som rammes av strenge straffer for narkotikalovbrudd, blant annet i artikkelen «Offer for narkotikaFORBUDET».",
-    "Har argumentert for avkriminalisering/legalisering av frivillige transaksjoner mellom voksne mennesker, blant annet hallikvirksomhet, med henvisning til selvråderett over egen kropp og eget liv.",
+    "Har argumentert for avkriminalisering/legalisering av frivillige transaksjoner mellom voksne mennesker, blant annet hallikvirksomhet, med henvisning til selvråderett over egen kropp og eget liv, senest i artikkelen «Legaliser hallikvirksomhet».",
     "Har gjennom en årrekke publisert kommentarer som forsvarer ytringsfrihet mot forbudslinjer, og advart mot at \"forståelse\" brukes til å unnskylde hat og tvang mot minoriteter, blant annet i artikkelen «Må bekjempes, ikke forstås».",
     "Har tatt til orde for å avskaffe monarkiet og privatisere kongehuset, senest utdypet i artikkelen «Avskaff monarkiet! Privatiser kongehuset!», med argumentet om at ingen privilegier bør arves og at alle mennesker bør være like for loven.",
     "Har kritisert at han selv ble utestengt fra Facebook, og brukt egen sak til å advare mot hvordan store private plattformer og myndigheters samarbeid med dem kan true ytringsfriheten til enkeltpersoner.",
@@ -185,7 +186,12 @@
     "Har argumentert mot statlig kontroll og overvåking av borgerne i trafikken i artikkelen «Storebror ser deg på veiene!».",
     "Har kritisert statlige strømstøtteordninger som Norgepris som økonomisk uforstandige inngrep som vrir folks insentiver, i artikkelen «Når populisme trumfer klima og økonomi».",
     "Har forsvart Pride som uttrykk for individers rett til å leve og elske som de selv ønsker, i artikkelen «Pride er viktigere enn noensinne!».",
-    "Har i Minerva-essayet «Frykten for de beste løsningene» argumentert for at privat konkurranse er bedre enn offentlig monopol, også innenfor justissektoren – et tidlig eksempel på hans argumentasjon for markedsløsninger på tradisjonelt statlige oppgaver."
+    "Har i Minerva-essayet «Frykten for de beste løsningene» argumentert for at privat konkurranse er bedre enn offentlig monopol, også innenfor justissektoren – et tidlig eksempel på hans argumentasjon for markedsløsninger på tradisjonelt statlige oppgaver.",
+    "Har argumentert for å legge ned det statlige postmonopolet i artikkelen «Legg ned Posten», og kritiserte regjeringens forsiktige tilbaketrekning fra en ny postlov for ikke å gå langt nok i retning av privat konkurranse.",
+    "Har gjennom kommentaren «Gavepakken til kommunister og nazister» advart mot at folk sorterer politikk i et forenklet venstre-høyre-skjema som favoriserer totalitære ideologier fremfor individuell frihet.",
+    "Har argumentert mot dødsstraff som et statlig overgrep mot individets liv, blant annet i artikkelen «Et viktig nei til dødsstraff» om omgjøring av dødsdommer i California.",
+    "Har uttrykt støtte til Ukrainas kamp mot Russlands angrepskrig som en forsvarskamp for et folks selvråderett, i artikkelen «Støtte Ukraina».",
+    "Har dekket Unge Venstres landsmøter for Liberaleren over flere år og løftet frem unge liberale stemmer og politiske uttalelser som fremmer individuell frihet."
   ],
   "themes": [
     "Libertarianisme og liberalisme",
@@ -195,42 +201,136 @@
     "Ruspolitikk og narkotikaforbud",
     "Skole- og utdanningspolitikk",
     "Demokratikritikk, monarki og likhet for loven",
-    "Formynderstat og individets selvråderett"
+    "Formynderstat og individets selvråderett",
+    "Internasjonal politikk og geopolitikk (Ukraina, USA/Trump, Argentina/Milei)"
   ],
   "texts": [
     {
-      "title": "Ukvalifiserte lærere?",
-      "date": "2026-10-01",
+      "title": "Legg ned Posten",
+      "date": "2026-03-18",
       "publication": "Liberaleren",
-      "kind": "kronikk",
-      "url": "https://www.liberaleren.no/2026/10/01/ukvalifiserte-laerere/",
+      "kind": "artikkel",
+      "url": "https://www.liberaleren.no/2026/03/18/legg-ned-posten/",
+      "foundBy": "research"
+    },
+    {
+      "title": "Legaliser hallikvirksomhet",
+      "date": "2026-10-15",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "url": "https://www.liberaleren.no/2026/10/15/legaliser-hallikvirksomhet-2/",
+      "foundBy": "research"
+    },
+    {
+      "title": "La Suel bli i Norge",
+      "date": "2026-05-29",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "url": "https://www.liberaleren.no/2026/05/29/la-suel-bli-i-norge/",
       "foundBy": "research"
     },
     {
       "title": "Konspigjengen",
       "date": "2026-02-26",
       "publication": "Liberaleren",
-      "kind": "kronikk",
+      "kind": "artikkel",
       "url": "https://www.liberaleren.no/2026/02/26/konspigjengen/",
       "foundBy": "research"
     },
     {
-      "title": "Folk flest er positive til innvandring",
-      "date": "2020-01-11",
-      "publication": "Utrop",
-      "kind": "kronikk",
-      "url": "https://www.utrop.no/plenum/ytringer/203081/",
+      "title": "Internasjonalt engasjement, egne kjepphester og litt frihet",
+      "date": "2025-10-31",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "url": "https://www.liberaleren.no/2025/10/31/internasjonalt-engasjement-egne-kjepphester-og-litt-frihet/",
       "foundBy": "research"
     },
     {
-      "title": "Frykten for de beste løsningene",
-      "date": "2009-06-15",
+      "title": "Forbudsmenneskene",
+      "date": "2025-05-19",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "url": "https://www.liberaleren.no/2025/05/19/forbudsmenneskene/",
+      "foundBy": "research"
+    },
+    {
+      "title": "Høyresidens kanon er ingen gavepakke til venstresiden",
       "publication": "Minerva",
       "kind": "kronikk",
-      "url": "https://www.minerva.no/frykten-for-de-beste-losningene/117808",
+      "url": "https://www.minerva.no/bent-johan-mosfjell-borgerlig-boker/hoyresidens-kanon-er-ingen-gavepakke-til-venstresiden/438324",
+      "foundBy": "research"
+    },
+    {
+      "title": "Unge Venstre representerer liberalismens høyborg i Norge",
+      "date": "2025-10-31",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Landsmøte i Unge Venstre",
+      "date": "2025-10-31",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Uttalelser om atomvåpen og partistøtte",
+      "date": "2025-11-02",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Menneskene på landsmøtet",
+      "date": "2025-11-02",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Peronistene er Trumps naturlige allierte",
+      "date": "2025-10-29",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Du skal ikke stjele!",
+      "date": "2025-10-27",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Innvandringspaternalismen",
+      "date": "2025-09-10",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Motbydelig fra Fremskrittspartiet og Høyre",
+      "date": "2025-08-29",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Nesten ingen ungdomsvold i Oslo",
+      "date": "2025-08-27",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
+      "foundBy": "research"
+    },
+    {
+      "title": "Politikere bestikker folk med deres egne penger",
+      "date": "2025-08-26",
+      "publication": "Liberaleren",
+      "kind": "artikkel",
       "foundBy": "research"
     }
   ],
   "sources": [],
-  "researchedAt": "2026-12-21T12:32:12.574Z"
+  "researchedAt": "2026-12-28T13:51:04.727Z"
 }

@@ -300,6 +300,15 @@
       "firstSeenAt": "2026-12-21T12:22:04.454Z"
     },
     {
+      "title": "Podcast: jul",
+      "url": "https://www.gullstandard.no/2026/12/25/podcast-jul-2/",
+      "date": "2026-12-25",
+      "publication": "Vegard Martinsen – Gullstandard",
+      "kind": "artikkel",
+      "foundBy": "feed",
+      "firstSeenAt": "2026-12-28T13:42:58.288Z"
+    },
+    {
       "title": "Elon Musks svik",
       "publication": "Gullstandard",
       "kind": "artikkel",
@@ -338,7 +347,7 @@
     ]
   },
   "imagePath": null,
-  "lastCheckedAt": "2026-12-21T12:22:04.454Z",
+  "lastCheckedAt": "2026-12-28T13:42:58.288Z",
   "lastResearchedAt": "2026-10-19T10:18:53.551Z",
   "lastWrittenAt": "2026-10-19T10:18:53.551Z"
 }
